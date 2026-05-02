@@ -28,6 +28,7 @@ class BinaryTree
         //"above" the parent node and vertical.
         //The numberings are arbitrary. I numbered every node left to right as they appear in the maze, without regard
         //to the walls.
+        //Also, added nodes 49L and 49R, the children of node 49 missing in the original maze
         BinaryTree tree = new BinaryTree();
         tree.root = new Node("A");
         tree.root.left = new Node("2");
